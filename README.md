@@ -36,6 +36,7 @@ Hands-on involvement in completing the salon interior project in collaboration w
 
 <img width="1280" height="960" alt="WhatsApp Image 2026-11-13 at 10 51 18 AM" src="https://github.com/user-attachments/assets/90b4cc4a-bdf3-483c-870c-5d8741d7704b" />
 
+![Uploading 1000910914.jpg…]()
 
 
 
